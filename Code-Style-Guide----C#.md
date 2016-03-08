@@ -7,3 +7,9 @@ https://msdn.microsoft.com/en-us/library/ff926074.aspx
 Indentation settings:
 * Indent using 4 spaces, convert all spaces to tabs.
 
+## Editor configuration: MonoDevelop
+
+This is what your configuration should look like if you're using MonoDevelop
+
+![MonoDevelop indentation configuration](http://i.imgur.com/QZ2coLo.png)
+
