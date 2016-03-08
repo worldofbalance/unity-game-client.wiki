@@ -8,3 +8,13 @@ http://www.oracle.com/technetwork/java/codeconvtoc-136057.html
 Indentation settings:
 
 Indent using 4 spaces, convert all spaces to tabs.
+
+## Editor configuration: IntelliJ
+ 
+Set indentation to 4 spaces. Do not enable tabs.
+![IntelliJ indentation settings](http://imgur.com/EKiaT43.png)
+
+You can configure IntelliJ to show whitespace characters. This is very helpful and recommended.
+
+![](http://i.imgur.com/sOcCeaS.png)
+
