@@ -18,3 +18,7 @@ To visualize line endings and whitespace - enable the following settings
 ![White space settings Monodevelop](http://i.imgur.com/zQuhB8x.png)
 
 
+## Editor configuration: Visual Studio
+
+Need some screenshots here.
+
