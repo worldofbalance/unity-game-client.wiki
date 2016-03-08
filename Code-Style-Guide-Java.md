@@ -1,13 +1,13 @@
-# World of Balance Game Servers
+# Java code style and conventions
 
 All of our gameservers are written in Java.
-For Java code we will be following Oracle's official code conventions which can be found at
 
+For Java code we will be following Oracle's official code conventions which can be found at:
 http://www.oracle.com/technetwork/java/codeconvtoc-136057.html
 
-Indentation settings:
+## Indentation settings
 
-Indent using 4 spaces, convert all tabs to spaces.
+* Indent using 4 spaces, convert all tabs to spaces.
 
 ## Editor configuration: IntelliJ
  
