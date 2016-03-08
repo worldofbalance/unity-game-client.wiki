@@ -7,7 +7,7 @@ http://www.oracle.com/technetwork/java/codeconvtoc-136057.html
 
 Indentation settings:
 
-Indent using 4 spaces, convert all spaces to tabs.
+Indent using 4 spaces, convert all tabs to spaces.
 
 ## Editor configuration: IntelliJ
  
