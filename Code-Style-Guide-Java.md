@@ -1,5 +1,3 @@
-# Java code style and conventions
-
 All of our gameservers are written in Java.
 
 For Java code we will be following Oracle's official code conventions which can be found at:
