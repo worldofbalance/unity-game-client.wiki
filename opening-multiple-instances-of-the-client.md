@@ -4,8 +4,8 @@
 
 * on mac
 
-* open the terminal and type `open -na unity`. from here you can select a copy of the project to run. selecting the project you are already running will give you an error prompt.
+- open the terminal and type `open -na unity`. from here you can select a copy of the project to run. selecting the project you are already running will give you an error prompt.
 
 * on windows
 
-* open unity and select copy of project
+- open unity and select copy of project
