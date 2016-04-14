@@ -1,3 +1,3 @@
 on mac
 
-open the terminal and type 'open -na unity'
+open the terminal and type `open -na unity`
