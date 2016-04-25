@@ -1,4 +1,4 @@
-[Link to Github Wiki page for WoB](https://github.com/worldofbalance/wiki/wiki)
+---[Link to Github Wiki page for WoB](https://github.com/worldofbalance/wiki/wiki)
 
 * [Config Environment variables](https://github.com/worldofbalance/unity-game-client/wiki/%5BConfig%5D-Environment-variables)
 
