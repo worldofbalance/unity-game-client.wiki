@@ -1,5 +1,7 @@
 ---[Link to Github Wiki page for WoB](https://github.com/worldofbalance/wiki/wiki)
 
+Client Table of Contents
+
 * [Config Environment variables](https://github.com/worldofbalance/unity-game-client/wiki/%5BConfig%5D-Environment-variables)
 
 * [Opening multiple instances of the client](https://github.com/worldofbalance/unity-game-client/wiki/opening-multiple-instances-of-the-client)
