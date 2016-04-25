@@ -1,1 +1,1 @@
-Change all your Debug.Log to DebugConsole.Log to display your debug messages on the UI instead of in your console.
+Change all your calls to Debug.Log instead to DebugConsole.Log to display your debug messages on the UI instead of in your console.
