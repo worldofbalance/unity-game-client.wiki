@@ -7,3 +7,5 @@ Client Table of Contents
 * [Opening multiple instances of the client](https://github.com/worldofbalance/unity-game-client/wiki/opening-multiple-instances-of-the-client)
 
 * [Quick guide on port usage](https://github.com/worldofbalance/unity-game-client/wiki/quick-guide-on-port-usage)
+
+* [Debug Console](https://github.com/worldofbalance/unity-game-client/wiki/Debug-Console)
