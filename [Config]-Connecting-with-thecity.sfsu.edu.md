@@ -7,14 +7,14 @@
 
 #Accounts you can use to host a `.jar` file
 Username | Password
-* wob_wob | Lam%oo9o
-* cow | Rah!h0ie
-* cos | Vae]v3ee
-* lby | ePho%eC5
-* cvg | Doh?k2ei
-* sdv | lu3Eech%
-* rno | vuL<owe7
-* dem | rah3Fo&Z
+wob_wob | Lam%oo9o
+cow | Rah!h0ie
+cos | Vae]v3ee
+lby | ePho%eC5
+cvg | Doh?k2ei
+sdv | lu3Eech%
+rno | vuL<owe7
+dem | rah3Fo&Z
 
 # Troubleshooting
 
