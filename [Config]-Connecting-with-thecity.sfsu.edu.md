@@ -1,4 +1,4 @@
-#Server configuration variables for thecity.sfsu.edu
+#Connecting with thecity.sfsu.edu
 
 1. ssh `username@thecity.sfsu.edu`
 2. Write your credentials
