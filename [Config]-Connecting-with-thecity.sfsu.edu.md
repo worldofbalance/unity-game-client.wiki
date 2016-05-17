@@ -20,4 +20,5 @@ For instance, the general ports we have are currently:
 
 It might change in the future, feel free to contact the server team to see which ports are currently active on `thecity.sfsu.edu`
 
-2. It may help if you run the code `ps aux | grep java` and it will display all the `java` processes that are running, which includes the `java` servers that are running in `thecity.sfsu.edu`
+Note: 
+> It may help if you run the code `ps aux | grep java` and it will display all the `java` processes that are running, which includes the `java` servers that are running in `thecity.sfsu.edu`
