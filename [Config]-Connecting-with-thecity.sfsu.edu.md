@@ -13,10 +13,10 @@
 
 For instance, the general ports we have are currently:
 
-`lobby`: `9255`
-`cow`: `20038`
-`rno`: `20039`
-`sdv`: `20040`
+* `lobby`: `9255`
+* `cow`: `20038`
+* `rno`: `20039`
+* `sdv`: `20040`
 
 It might change in the future, feel free to contact the server team to see which ports are currently active on `thecity.sfsu.edu`
 
