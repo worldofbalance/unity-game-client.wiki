@@ -37,5 +37,6 @@ Note:
 
 ## I am running an older version of `java`
 Edit your `.profile` in your `thecity` account so that it points to the current `java` version installed in the remote linux server.
-export JAVA_HOME="/opt/jdk1.8.0_77"
-export PATH=$JAVA_HOME/bin:$PATH
+
+`export JAVA_HOME="/opt/jdk1.8.0_77"
+export PATH=$JAVA_HOME/bin:$PATH`
