@@ -5,6 +5,17 @@
 3. Upload `.jar` files using [FileZilla](https://filezilla-project.org/) or any `FTP` client.
 4. Run the jar file using `java -jar jar_name.jar`
 
+#Accounts you can use to host a `.jar` file
+Username | Password
+* wob_wob | Lam%oo9o
+* cow | Rah!h0ie
+* cos | Vae]v3ee
+* lby | ePho%eC5
+* cvg | Doh?k2ei
+* sdv | lu3Eech%
+* rno | vuL<owe7
+* dem | rah3Fo&Z
+
 # Troubleshooting
 
 ## Connection refused error
