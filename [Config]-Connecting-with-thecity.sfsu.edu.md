@@ -5,7 +5,7 @@
 3. Upload `.jar` files using [FileZilla](https://filezilla-project.org/) or any `FTP` client.
 4. Run the jar file using `java -jar jar_name.jar`
 
-#thecity account
+#thecity accounts
 Username | Password
 |----------|----------|
 wob_wob | Lam%oo9o
