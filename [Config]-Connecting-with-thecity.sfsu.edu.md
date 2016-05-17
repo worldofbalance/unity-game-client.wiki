@@ -9,7 +9,7 @@
 
 ## Connection refused error
 
-1. If your client does not connect properly with the server hosted in thecity, your client's port configuration variables must be aligned with the server's port configuration variables.  
+If your client does not connect properly with the server hosted in thecity, your client's port configuration variables must be aligned with the server's port configuration variables.  
 
 For instance, the general ports we have are currently:
 
