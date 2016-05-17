@@ -7,6 +7,7 @@
 
 #Accounts you can use to host a `.jar` file
 Username | Password
+|----------|----------|
 wob_wob | Lam%oo9o
 cow | Rah!h0ie
 cos | Vae]v3ee
