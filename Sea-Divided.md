@@ -17,3 +17,22 @@ Future Concepts:
 * More players
 * Potential team based mode
 * Dynamic simulation of food chain with ai fish
+
+
+# Client Layout:
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/client-class.png)
+
+# Client Communication
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/client-communication.png)
+
+# Server Layout
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/server.png)
+
+# Different Species
+
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/SeaDivided/UI/NpcAmberjack.png)
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/SeaDivided/UI/NpcHerring.png)
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/SeaDivided/UI/NpcRedSnapper.png)
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/SeaDivided/UI/NpcSalmon.png)
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/SeaDivided/UI/NpcSmallFish2TurkishFish.png)
+![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/SeaDivided/UI/NpcDolpin.png)
