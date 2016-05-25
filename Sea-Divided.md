@@ -1,7 +1,6 @@
 # Sea Divided
 A game about playing as a fish
 
-Video[ Sea Divided Demo](https://youtu.be/LpwQZvV2_-o)
 
 Core Concepts:
 *  Move by clicking and your fish will move towards where you clicked
@@ -18,6 +17,12 @@ Future Concepts:
 * Potential team based mode
 * Dynamic simulation of food chain with ai fish
 
+
+
+# Videos
+[ Sea Divided Video](https://www.youtube.com/watch?v=co_Qe2wr9FI -o)
+
+[ Sea Divided Demo](https://youtu.be/LpwQZvV2_-o)
 
 # Client Layout:
 ![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/client-class.png)
