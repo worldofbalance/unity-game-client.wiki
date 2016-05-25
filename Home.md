@@ -9,3 +9,4 @@ Client Table of Contents
 * [Quick guide on port usage](https://github.com/worldofbalance/unity-game-client/wiki/quick-guide-on-port-usage)
 
 * [Debug Console](https://github.com/worldofbalance/unity-game-client/wiki/Debug-Console)
+* [Connecting with thecity.sfsu.edu](https://github.com/worldofbalance/unity-game-client/wiki/Connecting-with-thecity.sfsu.edu)
