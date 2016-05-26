@@ -1,6 +1,6 @@
 # Sea Divided
 A game about playing as a fish
-
+[Official Site](http://devon-s.github.io/Sea-Divided-Site/)
 
 Core Concepts:
 *  Move by clicking and your fish will move towards where you clicked
