@@ -1,4 +1,4 @@
----[Link to Github Wiki page for WoB](https://github.com/worldofbalance/wiki/wiki)
+---[Link to Github Wiki page for General WoB information](https://github.com/worldofbalance/wiki/wiki)
 
 Client Table of Contents
 
