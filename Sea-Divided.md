@@ -24,15 +24,6 @@ Future Concepts:
 
 [ Sea Divided Demo](https://youtu.be/LpwQZvV2_-o)
 
-# Client Layout:
-![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/client-class.png)
-
-# Client Communication
-![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/client-communication.png)
-
-# Server Layout
-![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/server.png)
-
 # Different Species
 
 ![](https://raw.githubusercontent.com/worldofbalance/wiki/master/imgs/SeaDivided/UI/NpcAmberjack.png)
